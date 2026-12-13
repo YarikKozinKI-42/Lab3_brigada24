@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Увійдіть до акаунта KitchenNotes або створіть новий, щоб зберігати й публікувати рецепти.">
+  <title>Вхід і реєстрація - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-login">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="recipe-item.html">Рецепт тижня</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" aria-current="page">Увійти</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container login-page">
+      <section class="login-box box" id="login" aria-labelledby="login-title">
+        <h1 id="login-title">Вхід</h1>
+        <p>Увійдіть, щоб зберігати улюблені рецепти й публікувати власні.</p>
+        <form action="#" method="post" class="form">
+            <div class="form-group">
+              <label for="login-email">Електронна пошта <span class="star" aria-hidden="true">*</span></label>
+              <input type="email" id="login-email" name="email" autocomplete="email" placeholder="you@example.com" required maxlength="100" aria-describedby="login-email-error">
+              <p class="error-text" id="login-email-error">Вкажіть адресу у форматі name@example.com.</p>
+            </div>
+            <div class="form-group">
+              <label for="login-password">Пароль <span class="star" aria-hidden="true">*</span></label>
+              <input type="password" id="login-password" name="password" autocomplete="current-password" required minlength="8" maxlength="64" aria-describedby="login-password-error">
+              <p class="error-text" id="login-password-error">Пароль має містити щонайменше 8 символів.</p>
+            </div>
+          <div class="checkbox-row">
+              <input type="checkbox" id="remember" name="remember">
+              <label for="remember">Запам'ятати мене</label>
+            </div>
+          <button class="btn" type="submit">Увійти</button>
+        </form>
+        <p class="login-switch">Ще немає акаунта? <a href="#register">Зареєструватися</a></p>
+      </section>
+
+      <section class="login-box box" id="register" aria-labelledby="register-title">
+        <h2 id="register-title">Реєстрація</h2>
+        <p>Акаунт безкоштовний, PRO можна підключити пізніше.</p>
+        <form action="#" method="post" class="form">
+            <div class="form-group">
+              <label for="reg-name">Ваше ім'я <span class="star" aria-hidden="true">*</span></label>
+              <input type="text" id="reg-name" name="name" autocomplete="name" placeholder="Олена" required minlength="3" maxlength="50" aria-describedby="reg-name-error">
+              <p class="error-text" id="reg-name-error">Вкажіть ім'я: щонайменше 3 символи.</p>
+            </div>
+            <div class="form-group">
+              <label for="reg-email">Електронна пошта <span class="star" aria-hidden="true">*</span></label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" placeholder="you@example.com" required maxlength="100" aria-describedby="reg-email-error">
+              <p class="error-text" id="reg-email-error">Вкажіть адресу у форматі name@example.com.</p>
+            </div>
+            <div class="form-group">
+              <label for="reg-password">Пароль <span class="star" aria-hidden="true">*</span></label>
+              <input type="password" id="reg-password" name="password" autocomplete="new-password" placeholder="Щонайменше 8 символів" required minlength="8" maxlength="64" aria-describedby="reg-password-error">
+              <p class="error-text" id="reg-password-error">Пароль має містити щонайменше 8 символів.</p>
+            </div>
+          <button class="btn" type="submit">Створити акаунт</button>
+        </form>
+        <p class="login-switch">Вже маєте акаунт? <a href="#login">Увійти</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24.</p>
+    </div>
+  </footer>
+</body>
+</html>
